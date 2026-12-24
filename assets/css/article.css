@@ -260,3 +260,337 @@ a.neighbor:hover { background: #fff; border-color: #a9d0bf; box-shadow: 0 10px 2
   .wx-article__header, #js_content { max-width: 677px; }
   .rich_media_content video.wx-video { display: none; }
 }
+
+/* ==========================================================================
+   《2013年～2019年部分活动合集》— retrospective supplement
+   A quiet jade-and-gold editorial layout layered over the same reading card.
+   ========================================================================== */
+.rich_media_content .supplement {
+  color: #30453c;
+  font-family: var(--font-ui);
+  text-align: left;
+  letter-spacing: normal;
+}
+.rich_media_content .supplement-ornament {
+  display: flex; align-items: center; justify-content: center; gap: 9px;
+  height: 12px; margin: 0 auto 15px;
+}
+.rich_media_content .supplement-ornament span {
+  display: block; width: 33px; height: 1px;
+  background: linear-gradient(90deg, rgba(188, 158, 95, 0), #c3a668);
+}
+.rich_media_content .supplement-ornament span:last-child { transform: scaleX(-1); }
+.rich_media_content .supplement-ornament i {
+  display: block; width: 6px; height: 6px; margin: 0 1px;
+  border: 1px solid #b99859; transform: rotate(45deg);
+}
+
+.rich_media_content .supplement-preface {
+  position: relative; margin: 0 0 0 !important; padding: 1px 0 34px;
+  text-align: center; border-bottom: 1px solid #e5ece8;
+}
+.rich_media_content .supplement-kicker {
+  margin: 0 0 20px !important; color: #9a7b41;
+  font-family: var(--font-ui); font-size: 11.5px; font-weight: 600;
+  line-height: 1.6; letter-spacing: .28em;
+}
+.rich_media_content .supplement-preface__copy { max-width: 598px; margin: 0 auto; }
+.rich_media_content .supplement-preface__lead {
+  margin: 0 0 12px !important; color: #233e34;
+  font-family: var(--font-serif); font-size: 18.5px; font-weight: 500;
+  line-height: 2.03; letter-spacing: .025em; text-align: justify;
+}
+.rich_media_content .supplement-preface__copy > p:last-child {
+  margin: 0 !important; color: #596f64; font-size: 15px; line-height: 1.95;
+  letter-spacing: .025em; text-align: justify;
+}
+.rich_media_content .supplement-facts {
+  display: flex; align-items: stretch; justify-content: center;
+  width: max-content; max-width: 100%; margin: 25px auto 0 !important; padding: 12px 0 !important;
+  border-top: 1px solid #e8ede9; border-bottom: 1px solid #e8ede9;
+}
+.rich_media_content .supplement-facts > div {
+  min-width: 92px; padding: 0 24px; border-left: 1px solid #e2eae5;
+  text-align: center;
+}
+.rich_media_content .supplement-facts > div:first-child { border-left: 0; }
+.rich_media_content .supplement-facts strong {
+  display: block; color: #0b7b5d; font-family: Georgia, "Times New Roman", var(--font-serif);
+  font-size: 23px; font-weight: 500; line-height: 1.35; letter-spacing: .015em; white-space: nowrap;
+}
+.rich_media_content .supplement-facts > div:last-child strong { font-size: 20px; line-height: 1.55; color: #8b6d38; letter-spacing: .02em; }
+.rich_media_content .supplement-facts span {
+  display: block; margin-top: 2px; color: #84968c; font-size: 10.5px;
+  font-weight: 400; line-height: 1.6; letter-spacing: .12em;
+}
+
+.rich_media_content .supplement-events { margin-top: 37px !important; }
+.rich_media_content .supplement-event { position: relative; margin: 0 !important; padding: 0 !important; }
+.rich_media_content .supplement-event + .supplement-event {
+  margin-top: 47px !important; padding-top: 43px !important; border-top: 1px solid #e5ece8;
+}
+.rich_media_content .supplement-event + .supplement-event::before {
+  position: absolute; top: -4px; left: 50%; width: 7px; height: 7px;
+  content: ""; background: #d4bc87; transform: translateX(-50%) rotate(45deg);
+  box-shadow: 0 0 0 3px #fff;
+}
+.rich_media_content .supplement-event__header {
+  display: flex; align-items: flex-start; gap: 14px; margin: 0 0 12px !important;
+}
+.rich_media_content .supplement-event__index {
+  display: inline-flex; align-items: center; justify-content: center; flex: 0 0 43px;
+  width: 43px; height: 43px; margin-top: 2px;
+  color: #896b38; background: #fbf8f0; border: 1px solid #d8c390; border-radius: 50%;
+  box-shadow: inset 0 0 0 3px #fff, 0 4px 10px -6px rgba(105, 82, 40, .34);
+  font-family: Georgia, "Times New Roman", serif; font-size: 14px; font-weight: 600;
+  line-height: 1; letter-spacing: .035em;
+}
+.rich_media_content .supplement-event__title {
+  margin: 0 !important; color: #173c31; font-family: var(--font-serif);
+  font-size: 21px; font-weight: 700; line-height: 1.68; letter-spacing: .03em;
+  text-align: left; overflow-wrap: anywhere;
+}
+.rich_media_content .supplement-event__desc {
+  margin: 0 !important; color: #3e5148; font-family: var(--font-ui);
+  font-size: 16.5px; font-weight: 400; line-height: 1.98; letter-spacing: .024em;
+  text-align: justify; text-indent: 2em; overflow-wrap: anywhere;
+}
+.rich_media_content .supplement-event__date {
+  color: #0a7658; font-weight: 600; letter-spacing: .015em;
+  font-variant-numeric: tabular-nums;
+}
+
+.rich_media_content .supplement-gallery {
+  width: 100%; max-width: 560px; margin: 21px auto 0 !important; padding: 0 !important;
+}
+.rich_media_content .supplement-gallery--single { display: flex; justify-content: center; align-items: flex-start; }
+.rich_media_content .supplement-photo {
+  position: relative; margin: 0 !important; padding: 0 !important; min-width: 0;
+  overflow: hidden; background: #edf2ef; border-radius: 7px;
+  box-shadow: 0 9px 24px -16px rgba(18, 56, 44, .48), 0 1px 3px rgba(18, 56, 44, .12);
+}
+.rich_media_content .supplement-photo::after {
+  position: absolute; inset: 0; content: ""; pointer-events: none;
+  border: 1px solid rgba(16, 58, 46, .095); border-radius: inherit;
+}
+.rich_media_content .supplement-photo img {
+  display: block; width: 100%; height: auto !important; margin: 0; border: 0; border-radius: inherit;
+  background: #edf2ef;
+}
+.rich_media_content .supplement-gallery--single .supplement-photo { flex: none; width: 100%; max-width: 560px; }
+.rich_media_content .supplement-gallery--single .supplement-photo.is-portrait { max-width: 420px; }
+.rich_media_content .supplement-photo--lead { width: 100%; margin-bottom: 10px !important; }
+.rich_media_content .supplement-gallery__pair {
+  display: flex; align-items: flex-start; justify-content: center; gap: 10px; width: 100%;
+}
+.rich_media_content .supplement-gallery__pair .supplement-photo { flex-basis: 0; }
+
+.rich_media_content .supplement-coda {
+  margin-top: 48px !important; padding-top: 32px !important;
+  text-align: center; border-top: 1px solid #e5ece8;
+}
+.rich_media_content .supplement-coda .supplement-ornament { margin-bottom: 15px; }
+.rich_media_content .supplement-coda__line {
+  margin: 0 0 7px !important; color: #26473b; font-family: var(--font-serif);
+  font-size: 21px; font-weight: 600; line-height: 1.8; letter-spacing: .18em;
+}
+.rich_media_content .supplement-coda__sign {
+  margin: 0 !important; color: #8a9c93; font-size: 11.5px; line-height: 1.8; letter-spacing: .14em;
+}
+
+/* Retrospective badge used only on the supplementary article. */
+.supplement-badge {
+  display: inline-flex; align-items: center; padding: 1px 7px; color: #85652d;
+  background: #fbf4e4; border: 1px solid #e7d5ad; border-radius: 4px;
+  font-size: 11px; font-weight: 600; line-height: 19px; letter-spacing: .05em;
+}
+
+@media (max-width: 560px) {
+  .rich_media_content .supplement-preface { padding-bottom: 27px; }
+  .rich_media_content .supplement-ornament { margin-bottom: 13px; }
+  .rich_media_content .supplement-kicker { margin-bottom: 15px !important; font-size: 10.5px; letter-spacing: .22em; }
+  .rich_media_content .supplement-preface__lead { font-size: 17px; line-height: 1.98; letter-spacing: .015em; }
+  .rich_media_content .supplement-preface__copy > p:last-child { font-size: 14px; line-height: 1.92; }
+  .rich_media_content .supplement-facts { margin-top: 20px !important; padding: 10px 0 !important; }
+  .rich_media_content .supplement-facts > div { min-width: 74px; padding: 0 12px; }
+  .rich_media_content .supplement-facts strong { font-size: 21px; }
+  .rich_media_content .supplement-facts > div:last-child strong { font-size: 16px; line-height: 1.78; }
+  .rich_media_content .supplement-facts span { font-size: 9.5px; letter-spacing: .07em; }
+  .rich_media_content .supplement-events { margin-top: 29px !important; }
+  .rich_media_content .supplement-event + .supplement-event { margin-top: 34px !important; padding-top: 31px !important; }
+  .rich_media_content .supplement-event__header { gap: 10px; margin-bottom: 10px !important; }
+  .rich_media_content .supplement-event__index { flex-basis: 38px; width: 38px; height: 38px; margin-top: 2px; font-size: 12.5px; }
+  .rich_media_content .supplement-event__title { font-size: 19px; line-height: 1.68; letter-spacing: .02em; }
+  .rich_media_content .supplement-event__desc { font-size: 16px; line-height: 1.92; letter-spacing: .012em; }
+  .rich_media_content .supplement-gallery { margin-top: 17px !important; }
+  .rich_media_content .supplement-gallery__pair { gap: 8px; }
+  .rich_media_content .supplement-photo--lead { margin-bottom: 8px !important; }
+  .rich_media_content .supplement-photo { border-radius: 6px; }
+  .rich_media_content .supplement-gallery__pair.is-mixed { flex-direction: column; align-items: center; gap: 10px; }
+  .rich_media_content .supplement-gallery__pair.is-mixed .supplement-photo { flex: 0 0 auto !important; width: 100%; }
+  .rich_media_content .supplement-gallery__pair.is-mixed .supplement-photo.is-portrait { max-width: 250px; }
+  .rich_media_content .supplement-coda { margin-top: 36px !important; padding-top: 27px !important; }
+  .rich_media_content .supplement-coda__line { font-size: 19px; letter-spacing: .12em; }
+  .rich_media_content .supplement-coda__sign { font-size: 10.5px; letter-spacing: .09em; }
+}
+
+@media (max-width: 374px) {
+  .rich_media_content .supplement-facts > div { min-width: 0; padding: 0 10px; }
+  .rich_media_content .supplement-facts strong { font-size: 19px; }
+  .rich_media_content .supplement-facts > div:last-child strong { font-size: 14.5px; line-height: 2; }
+  .rich_media_content .supplement-event__title { font-size: 18px; }
+}
+
+/* ==========================================================================
+   《兰州汉服雅集会丙午年（2026）年鉴》— 红金岁序年度特辑
+   Modelled after the red annual-report tradition of earlier yearbooks.
+   ========================================================================== */
+.rich_media_content .yearbook {
+  --yb-red: #9d2733;
+  --yb-bright: #bd313d;
+  --yb-gold: #e4c17e;
+  --yb-cream: #fff6e7;
+  color: #3e2c2d;
+  font-family: var(--font-ui);
+  letter-spacing: normal;
+  text-align: left;
+}
+
+/* Opening: supplied portrait cover on an ivory mount + annual greeting. */
+.rich_media_content .yearbook-hero {
+  position: relative; margin: 0 0 4px !important; padding: 31px 27px !important; overflow: hidden;
+  color: var(--yb-cream); border-radius: 14px;
+  background:
+    radial-gradient(400px 250px at 96% -12%, rgba(255, 219, 163, .17), transparent 70%),
+    radial-gradient(360px 260px at -3% 108%, rgba(233, 171, 121, .12), transparent 72%),
+    linear-gradient(135deg, #88212d 0%, #a52a36 48%, #b63741 100%);
+  box-shadow: 0 20px 38px -26px rgba(105, 24, 35, .78);
+}
+.rich_media_content .yearbook-hero::before {
+  position: absolute; top: -150px; right: -132px; width: 330px; height: 330px;
+  content: ""; border: 1px solid rgba(239, 205, 143, .22); border-radius: 50%;
+  box-shadow: 0 0 0 21px rgba(239, 205, 143, .045), inset 0 0 0 17px rgba(239, 205, 143, .035);
+  pointer-events: none;
+}
+.rich_media_content .yearbook-hero::after {
+  position: absolute; right: 32px; bottom: -58px;
+  color: rgba(255, 226, 178, .055); content: "午"; pointer-events: none;
+  font-family: "STKaiti", "KaiTi", var(--font-serif); font-size: 210px; line-height: 1;
+}
+.rich_media_content .yearbook-hero__inner {
+  position: relative; z-index: 2; display: flex; align-items: center; gap: 28px;
+}
+.rich_media_content .yearbook-hero__book {
+  flex: 0 0 208px; width: 208px; margin: 0 !important; padding: 7px !important;
+  background: #fff7e9; border-radius: 5px;
+  box-shadow: 0 17px 29px -13px rgba(51, 15, 20, .64), 0 2px 4px rgba(51, 15, 20, .2);
+  transform: rotate(-1.8deg);
+}
+.rich_media_content .yearbook-hero__book img {
+  display: block; width: 100%; height: auto !important; margin: 0; border: 0; border-radius: 2px;
+}
+.rich_media_content .yearbook-hero__copy { flex: 1; min-width: 0; }
+.rich_media_content .yearbook-hero__eyebrow {
+  display: flex; align-items: center; gap: 8px; margin: 0 0 9px !important;
+  color: #f1d697; font-family: var(--font-ui); font-size: 11px; font-weight: 500;
+  line-height: 1.7; letter-spacing: .18em; white-space: nowrap;
+}
+.rich_media_content .yearbook-hero__eyebrow span { display: block; flex: none; width: 19px; height: 1px; background: rgba(241, 214, 151, .65); }
+.rich_media_content .yearbook-hero__title {
+  margin: 0 0 12px !important; color: #fff8e9;
+  font-family: var(--font-serif); font-size: 35px; font-weight: 700;
+  line-height: 1.4; letter-spacing: .085em; text-shadow: 0 2px 13px rgba(66, 14, 22, .25);
+}
+.rich_media_content .yearbook-hero__title em { color: #f4d99c; font-style: normal; }
+.rich_media_content .yearbook-hero__prose p {
+  margin: 0 0 8px !important; color: rgba(255, 244, 231, .86);
+  font-size: 14px; font-weight: 400; line-height: 1.96; letter-spacing: .022em; text-align: justify;
+}
+.rich_media_content .yearbook-hero__prose p:last-child { margin-bottom: 0 !important; }
+
+/* Seven chapters / PART.01 ... PART.07. */
+.rich_media_content .yearbook-chapters { margin-top: 34px !important; }
+.rich_media_content .yearbook-chapter { position: relative; margin: 0 !important; padding: 0 !important; }
+.rich_media_content .yearbook-chapter + .yearbook-chapter {
+  margin-top: 39px !important; padding-top: 36px !important; border-top: 1px solid #f0dedd;
+}
+.rich_media_content .yearbook-chapter + .yearbook-chapter::before {
+  position: absolute; top: -4px; left: 50%; width: 7px; height: 7px;
+  content: ""; background: #d9b16b; transform: translateX(-50%) rotate(45deg);
+  box-shadow: 0 0 0 3px #fff;
+}
+.rich_media_content .yearbook-chapter__header { max-width: 620px; margin: 0 auto 18px !important; text-align: center; }
+.rich_media_content .yearbook-chapter__part {
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  margin: 0 0 9px !important; color: #ae2f3b;
+  font-family: Georgia, "Times New Roman", serif; font-size: 12px; font-weight: 700;
+  line-height: 1.6; letter-spacing: .18em;
+}
+.rich_media_content .yearbook-chapter__part span {
+  display: block; width: 25px; height: 1px; background: linear-gradient(90deg, rgba(213, 166, 94, 0), #d3a55d);
+}
+.rich_media_content .yearbook-chapter__part span:last-child { transform: scaleX(-1); }
+.rich_media_content .yearbook-chapter__title {
+  margin: 0 !important; color: #722530; font-family: var(--font-serif);
+  font-size: 21.5px; font-weight: 700; line-height: 1.68; letter-spacing: .035em;
+  text-align: center; text-wrap: balance; overflow-wrap: anywhere;
+}
+.rich_media_content .yearbook-chapter__photo {
+  width: 100%; max-width: 590px; margin: 0 auto !important; padding: 7px !important;
+  background: #fffaf2; border: 1px solid #ecdcc1; border-radius: 11px;
+  box-shadow: 0 15px 30px -23px rgba(104, 35, 41, .58), 0 2px 4px rgba(104, 35, 41, .075);
+}
+.rich_media_content .yearbook-chapter__photo img {
+  display: block; width: 100%; height: auto !important; margin: 0; border: 0; border-radius: 5px;
+  background: #f4ebe1;
+}
+
+/* Closing colophon in the same red-and-gold annual palette. */
+.rich_media_content .yearbook-coda {
+  position: relative; margin-top: 39px !important; padding: 24px 20px 23px !important; overflow: hidden;
+  color: var(--yb-cream); text-align: center; border-radius: 12px;
+  background: linear-gradient(135deg, #88222e 0%, #a52b37 54%, #b73742 100%);
+  box-shadow: 0 16px 32px -25px rgba(102, 27, 35, .76);
+}
+.rich_media_content .yearbook-coda::before {
+  position: absolute; inset: 7px; content: ""; pointer-events: none;
+  border: 1px solid rgba(244, 213, 157, .3); border-radius: 7px;
+}
+.rich_media_content .yearbook-coda__ornament { display: flex; align-items: center; justify-content: center; gap: 9px; margin-bottom: 11px; }
+.rich_media_content .yearbook-coda__ornament span { display: block; width: 30px; height: 1px; background: linear-gradient(90deg, transparent, #efd698); }
+.rich_media_content .yearbook-coda__ornament span:last-child { transform: scaleX(-1); }
+.rich_media_content .yearbook-coda__ornament i { display: block; width: 6px; height: 6px; border: 1px solid #f1d89f; transform: rotate(45deg); }
+.rich_media_content .yearbook-coda__org {
+  margin: 0 0 5px !important; color: #fff1d6; font-family: var(--font-serif);
+  font-size: 24px; font-weight: 600; line-height: 1.75; letter-spacing: .15em;
+}
+.rich_media_content .yearbook-coda__year { margin: 0 !important; color: rgba(249, 224, 177, .8); font-size: 11.5px; font-weight: 400; line-height: 1.8; letter-spacing: .2em; }
+
+@media (max-width: 560px) {
+  .rich_media_content .yearbook-hero { padding: 24px 18px 25px !important; border-radius: 12px; }
+  .rich_media_content .yearbook-hero__inner { flex-direction: column; gap: 21px; }
+  .rich_media_content .yearbook-hero__book { flex-basis: 194px; width: 194px; padding: 6px !important; transform: rotate(-1.4deg); }
+  .rich_media_content .yearbook-hero__copy { width: 100%; }
+  .rich_media_content .yearbook-hero__eyebrow { justify-content: center; margin-bottom: 8px !important; font-size: 10.5px; letter-spacing: .16em; }
+  .rich_media_content .yearbook-hero__title { margin-bottom: 11px !important; font-size: 31px; line-height: 1.42; letter-spacing: .07em; text-align: center; }
+  .rich_media_content .yearbook-hero__prose p { font-size: 14px; line-height: 1.95; letter-spacing: .012em; }
+  .rich_media_content .yearbook-chapters { margin-top: 28px !important; }
+  .rich_media_content .yearbook-chapter + .yearbook-chapter { margin-top: 30px !important; padding-top: 28px !important; }
+  .rich_media_content .yearbook-chapter__header { margin-bottom: 14px !important; }
+  .rich_media_content .yearbook-chapter__part { margin-bottom: 7px !important; font-size: 11px; letter-spacing: .15em; }
+  .rich_media_content .yearbook-chapter__part span { width: 20px; }
+  .rich_media_content .yearbook-chapter__title { font-size: 18.5px; line-height: 1.72; letter-spacing: .022em; }
+  .rich_media_content .yearbook-chapter__photo { padding: 5px !important; border-radius: 9px; }
+  .rich_media_content .yearbook-chapter__photo img { border-radius: 4px; }
+  .rich_media_content .yearbook-coda { margin-top: 30px !important; padding: 21px 15px 20px !important; border-radius: 10px; }
+  .rich_media_content .yearbook-coda__org { font-size: 21px; letter-spacing: .11em; }
+  .rich_media_content .yearbook-coda__year { font-size: 10.5px; letter-spacing: .15em; }
+}
+
+@media (max-width: 374px) {
+  .rich_media_content .yearbook-hero { padding-left: 14px !important; padding-right: 14px !important; }
+  .rich_media_content .yearbook-hero__book { flex-basis: 178px; width: 178px; }
+  .rich_media_content .yearbook-hero__title { font-size: 29px; }
+  .rich_media_content .yearbook-chapter__title { font-size: 18px; }
+  .rich_media_content .yearbook-coda__org { font-size: 20px; }
+}

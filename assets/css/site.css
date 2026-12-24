@@ -203,6 +203,15 @@ button, input { font: inherit; }
   color: #097a56; background: #eaf7f0; border: 1px solid #d2ede0;
   border-radius: 4px; font-size: 10.5px; font-weight: 600; letter-spacing: .03em; line-height: 1.45;
 }
+.supplement-dot {
+  display: inline-flex; align-items: center; padding: 2px 6px;
+  color: #86662f; background: #fbf4e4; border: 1px solid #e8d6ae;
+  border-radius: 4px; font-size: 10.5px; font-weight: 600; letter-spacing: .04em; line-height: 1.45;
+}
+.story--supplement .story__link { background: linear-gradient(90deg, #fffdf8 0%, #fff 58%); }
+.story--supplement .story__link:hover { background: linear-gradient(90deg, #fffcf3 0%, #fffdf9 58%); }
+.story--supplement .story__cover { box-shadow: 0 6px 17px -5px rgba(20, 63, 50, .28); }
+.story--supplement .story__cover::after { border-color: rgba(183, 151, 86, .2); }
 .story__meta time { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .story__meta .icon { opacity: .8; }
 .story__time { margin-left: 6px; color: #9aa9a1; letter-spacing: .02em; }
